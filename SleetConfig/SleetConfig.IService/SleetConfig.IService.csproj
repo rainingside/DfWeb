@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\General\SleetGeneral\SleetGeneral.csproj" />
+    <ProjectReference Include="..\..\Helper\SleetHelper.EF\SleetHelper.EF.csproj" />
+    <ProjectReference Include="..\SleetConfig.Models\SleetConfig.Models.csproj" />
+  </ItemGroup>
+
+</Project>

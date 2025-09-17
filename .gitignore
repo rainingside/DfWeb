@@ -1,0 +1,23 @@
+﻿################################################################################
+# 此 .gitignore 文件已由 Microsoft(R) Visual Studio 自动创建。
+################################################################################
+
+/.vs
+/General/SleetGeneral/bin/Debug/net8.0
+/General/SleetGeneral/obj
+/General/SleetGeneral.DotNet/bin/Debug/net8.0
+/General/SleetGeneral.DotNet/obj
+/Helper/SleetHelper/bin/Debug/net8.0
+/Helper/SleetHelper/obj
+/Helper/SleetHelper.EF/bin/Debug/net8.0
+/Helper/SleetHelper.EF/obj
+/SleetConfig/SleetConfig.IService/bin/Debug/net8.0
+/SleetConfig/SleetConfig.IService/obj
+/SleetConfig/SleetConfig.Server/bin/Debug/net8.0
+/SleetConfig/SleetConfig.Server/obj
+/SleetConfig/SleetConfig.Service/bin/Debug/net8.0
+/SleetConfig/SleetConfig.Service/obj
+/SleetConfig.Models/bin/Debug/net8.0
+/SleetConfig.Models/obj
+/SleetConfig/SleetConfig.Models/bin/Debug/net8.0
+/SleetConfig/SleetConfig.Models/obj

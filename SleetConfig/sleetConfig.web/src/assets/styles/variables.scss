@@ -1,0 +1,21 @@
+/* 基础变量 */
+$--color-base: rgb(224, 242, 241);
+
+$--el-table-border-color: white;
+
+
+/* 导入Element Plus主题文件 */
+@forward 'element-plus/theme-chalk/src/common/var.scss' with (
+  $table: (
+    'header-bg-color': $--color-base,
+    'tr-bg-color': $--color-base,
+    'border-color': $--el-table-border-color
+  )
+);
+
+/* 引入所有组件样式 */
+@use "element-plus/theme-chalk/src/index.scss" as *;
+
+html,body {
+    background-color: $--color-base;
+}
